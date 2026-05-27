@@ -2,9 +2,14 @@
 
 Estudo experimental sobre robustez de CNNs a transformações visuais, usando PyTorch e MNIST.
 
+## Integrantes
+
+- Kaio Vinicius Meireles Alves - RM553282
+- Lucas Alves de Souza -  RM553956
+
 ## O que está aqui
 
-`cnn_invariancia_mnist.ipynb` — notebook completo com implementação, experimentos e análise.
+`CP3.ipynb` — notebook completo com implementação, experimentos e análise.
 
 **4 arquiteturas:** SimpleCNN, DeepCNN, DropoutCNN, NoPoolCNN  
 **2 condições de treino:** com e sem data augmentation  
@@ -14,7 +19,7 @@ Estudo experimental sobre robustez de CNNs a transformações visuais, usando Py
 
 ```bash
 pip install torch torchvision matplotlib pandas
-jupyter notebook cnn_invariancia_mnist.ipynb
+jupyter notebook CP3.ipynb
 ```
 
 O dataset MNIST é baixado automaticamente na primeira execução.
